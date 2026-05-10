@@ -1,0 +1,3 @@
+CP01 - Login valido
+CP02 - Password inválida
+CP03 - Usuario inexistente
