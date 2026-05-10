@@ -1,3 +1,7 @@
 CP01 - Login valido
+<<<<<<< HEAD
 CP02 - Password invalida
+=======
+CP02 - Password inválida
+>>>>>>> feature/login-tests
 CP03 - Usuario inexistente
