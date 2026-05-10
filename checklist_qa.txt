@@ -1,0 +1,5 @@
+Verificar login valido
+Verificar login invalido
+Validar recuperacion de contraseña
+Validar logout
+Verificar mensajes de error
